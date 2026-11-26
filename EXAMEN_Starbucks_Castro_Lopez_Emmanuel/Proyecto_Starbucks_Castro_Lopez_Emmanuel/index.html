@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Starbucks</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <img src="img/logo.svg" alt="Logo Starbucks">
+        <h1>STARBUCKS</h1>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#frappuccino">Frappuccino</a>
+        <a href="#frias">Bebidas Frías</a>
+        <a href="#coldbrew">Cold Brew</a>
+        <a href="#calientes">Bebidas Calientes</a>
+        <a href="#te">Té</a>
+        <a href="#pedido">Formulario</a>
+    </nav>
+
+    <main>
+        <section id="inicio" class="promocion">
+            <h2>Promoción de Bebidas</h2>
+            <p>En la compra de un <strong>Frappuccino</strong> o <strong>Cold Brew</strong> grande, llévate una bebida de <strong>Té</strong> o <strong>Bebida Fría</strong> al <strong>50% de descuento</strong>.</p>
+            <p>Combo Estudiante: 1 Bebida Caliente + Galleta por $85 MXN.</p>
+        </section>
+
+        <section id="frappuccino" class="categoria">
+            <h2>Frappuccino</h2>
+            <div class="bebida">
+                <h3>Caramel Frappuccino</h3>
+                <p>Café mezclado con hielo, leche, caramelo y crema batida.</p>
+                <span>$85 MXN</span>
+            </div>
+            <div class="bebida">
+                <h3>Mocha Frappuccino</h3>
+                <p>Café con chocolate mocha, hielo, leche y crema batida.</p>
+                <span>$82 MXN</span>
+            </div>
+        </section>
+
+        <section id="frias" class="categoria">
+            <h2>Bebidas Frías</h2>
+            <div class="bebida">
+                <h3>Iced Caramel Macchiato</h3>
+                <p>Leche fría con vainilla, café espresso y caramelo.</p>
+                <span>$78 MXN</span>
+            </div>
+            <div class="bebida">
+                <h3>Strawberry Refresher</h3>
+                <p>Bebida refrescante de fresa con hielo.</p>
+                <span>$75 MXN</span>
+            </div>
+        </section>
+
+        <section id="coldbrew" class="categoria">
+            <h2>Cold Brew</h2>
+            <div class="bebida">
+                <h3>Cold Brew Clásico</h3>
+                <p>Café preparado en frío durante 20 horas, sabor suave.</p>
+                <span>$72 MXN</span>
+            </div>
+            <div class="bebida">
+                <h3>Vanilla Sweet Cream Cold Brew</h3>
+                <p>Cold Brew con crema dulce de vainilla.</p>
+                <span>$80 MXN</span>
+            </div>
+        </section>
+
+        <section id="calientes" class="categoria">
+            <h2>Bebidas Calientes</h2>
+            <div class="bebida">
+                <h3>Caffè Latte</h3>
+                <p>Café espresso con leche vaporizada y espuma ligera.</p>
+                <span>$68 MXN</span>
+            </div>
+            <div class="bebida">
+                <h3>Chocolate Caliente</h3>
+                <p>Leche caliente con cacao y crema batida.</p>
+                <span>$70 MXN</span>
+            </div>
+        </section>
+
+        <section id="te" class="categoria">
+            <h2>Té</h2>
+            <div class="bebida">
+                <h3>Matcha Green Tea Latte</h3>
+                <p>Té verde matcha con leche vaporizada.</p>
+                <span>$76 MXN</span>
+            </div>
+            <div class="bebida">
+                <h3>Chai Tea Latte</h3>
+                <p>Té negro con canela, especias y leche caliente.</p>
+                <span>$74 MXN</span>
+            </div>
+        </section>
+
+        <section id="pedido" class="formulario">
+            <h2>Haz tu Pedido</h2>
+            <form>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+
+                <label for="bebida">Selecciona tu bebida:</label>
+                <select id="bebida" name="bebida">
+                    <option value="Frappuccino">Frappuccino</option>
+                    <option value="Bebida Fria">Bebida Fría</option>
+                    <option value="Cold Brew">Cold Brew</option>
+                    <option value="Bebida Caliente">Bebida Caliente</option>
+                    <option value="Te">Té</option>
+                </select>
+
+                <label for="tamano">Tamaño:</label>
+                <select id="tamano" name="tamano">
+                    <option value="Chico">Chico</option>
+                    <option value="Grande">Grande</option>
+                    <option value="Venti">Venti</option>
+                </select>
+
+                <button type="submit">Enviar Pedido</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Alumno: Castro Lopez Emmanuel</p>
+    </footer>
+
+</body>
+</html>
