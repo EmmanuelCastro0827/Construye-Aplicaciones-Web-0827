@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F2F0EB;
+    color: #1E3932;
+    margin: 0;
+}
+
+header {
+    background-color: #FFFFFF;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 3px solid #00704A;
+}
+
+header img {
+    width: 60px;
+}
+
+header h1 {
+    color: #00704A;
+    margin: 5px 0 0 0;
+}
+
+nav {
+    background-color: #1E3932;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+main {
+    width: 85%;
+    margin: 20px auto;
+}
+
+.promocion {
+    background-color: #00704A;
+    color: #FFFFFF;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.categoria h2 {
+    color: #00704A;
+    border-bottom: 2px solid #00704A;
+}
+
+.bebida {
+    background-color: #FFFFFF;
+    padding: 15px;
+    margin-bottom: 12px;
+    border: 1px solid #CCCCCC;
+}
+
+.bebida span {
+    color: #00704A;
+    font-weight: bold;
+}
+
+.formulario {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border: 1px solid #CCCCCC;
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    background-color: #00704A;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #1E3932;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
